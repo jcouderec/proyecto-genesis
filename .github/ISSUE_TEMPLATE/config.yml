@@ -1,0 +1,11 @@
+# Issue template chooser configuration — TEMPLATE
+# Docs: https://docs.github.com/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository
+
+blank_issues_enabled: false
+contact_links:
+  - name: Question / Discussion
+    url: <discussion-or-forum-url>
+    about: Please ask and answer questions here.
+  - name: Security Vulnerability
+    url: <security-policy-url>
+    about: Please report security issues privately per our Security Policy.

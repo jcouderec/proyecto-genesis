@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------------------
+# .gitignore — TEMPLATE
+# Add language-, framework-, and tool-specific ignore rules as the stack is
+# chosen. The entries below are generic and safe defaults.
+# ---------------------------------------------------------------------------
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+*.log
+logs/
+
+# Build / distribution output
+dist/
+build/
+out/
+tmp/
+coverage/
+
+# Dependency directories
+node_modules/
+vendor/
+.venv/
