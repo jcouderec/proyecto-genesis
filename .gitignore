@@ -1,7 +1,6 @@
 # ---------------------------------------------------------------------------
-# .gitignore — TEMPLATE
-# Add language-, framework-, and tool-specific ignore rules as the stack is
-# chosen. The entries below are generic and safe defaults.
+# .gitignore
+# Generic defaults followed by stack-specific rules (Next.js / TypeScript).
 # ---------------------------------------------------------------------------
 
 # Operating system
@@ -37,3 +36,21 @@ coverage/
 node_modules/
 vendor/
 .venv/
+
+# ---------------------------------------------------------------------------
+# Next.js / TypeScript
+# ---------------------------------------------------------------------------
+
+# Next.js build output
+.next/
+next-env.d.ts
+
+# TypeScript incremental build metadata
+*.tsbuildinfo
+
+# Tooling caches
+.eslintcache
+.turbo/
+
+# Vercel
+.vercel

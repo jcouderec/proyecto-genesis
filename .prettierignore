@@ -1,0 +1,17 @@
+# Build output and caches
+.next/
+out/
+build/
+dist/
+coverage/
+node_modules/
+.vercel/
+
+# Generated
+next-env.d.ts
+*.tsbuildinfo
+package-lock.json
+
+# Documentation templates use hand-tuned Markdown table alignment that
+# Prettier would reflow. Formatting is enforced on source, not on docs.
+*.md
