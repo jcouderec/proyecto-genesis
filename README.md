@@ -1,153 +1,290 @@
-<!--
-  TEMPLATE ONLY — replace all placeholder text (wrapped in < >) with
-  project-specific content. Do not remove section headings.
--->
-
 # Proyecto Génesis
 
-| Field                | Value                                             |
-| -------------------- | ------------------------------------------------- |
-| **Document ID**      | `DOC-README-0001`                                 |
-| **Version**          | `0.1.0`                                            |
-| **Status**           | `Draft`                                            |
-| **Owner**            | `<Owner name / team>`                              |
-| **Author(s)**        | `<Author(s)>`                                      |
-| **Created**          | `<YYYY-MM-DD>`                                     |
-| **Last Updated**     | `<YYYY-MM-DD>`                                     |
-| **Classification**   | `<Public / Internal / Confidential>`              |
+> **Study Scripture through natural conversation, always grounded in the Bible.**
 
 ---
 
-## 1. Overview
+## Overview
 
-> _One-paragraph summary of what this repository contains and the problem it solves._
+Proyecto Génesis is an AI-assisted Bible study platform designed to help people understand Scripture through transparent, conversational, and academically grounded study.
 
-## 2. Purpose
+Its purpose is **not** to replace the Bible, pastors, prayer, or personal study. Instead, Proyecto Génesis serves as a study companion that helps users explore biblical passages, historical context, original languages, cross-references, and recognized Christian interpretations while keeping Scripture as the highest authority.
 
-> _State the purpose of this project._
+---
 
-## 3. Scope
+## Mission
 
-> _Describe what is in scope and out of scope for this repository._
+To make serious, trustworthy Bible study accessible through modern technology while preserving the integrity and authority of Scripture.
 
-## 4. Table of Contents
+---
 
-- [1. Overview](#1-overview)
-- [2. Purpose](#2-purpose)
-- [3. Scope](#3-scope)
-- [4. Table of Contents](#4-table-of-contents)
-- [5. Prerequisites](#5-prerequisites)
-- [6. Installation](#6-installation)
-- [7. Usage](#7-usage)
-- [8. Project Structure](#8-project-structure)
-- [9. Documentation](#9-documentation)
-- [10. Contributing](#10-contributing)
-- [11. Roadmap](#11-roadmap)
-- [12. Changelog](#12-changelog)
-- [13. License](#13-license)
-- [14. Support](#14-support)
+## Vision
 
-## 5. Prerequisites
+To become the world's most trusted AI-assisted Bible study platform by combining biblical fidelity, transparent AI, and exceptional user experience.
 
-| Requirement      | Version   | Notes                                     |
-| ---------------- | --------- | ----------------------------------------- |
-| Node.js          | `>=20.9`  | Pinned to `24` via [`.nvmrc`](.nvmrc).    |
-| npm              | `>=10`    | Lockfile is `package-lock.json`.          |
-| OpenAI API key   | —         | Required at runtime. See §6.              |
+---
 
-## 6. Installation
+# Core Principles
 
-```bash
-# 1. Install dependencies
-npm install
+Proyecto Génesis is built upon several non-negotiable principles.
 
-# 2. Create your local environment file
-cp .env.example .env.local
+## Scripture First
 
-# 3. Add your OpenAI API key to .env.local
-#    OPENAI_API_KEY=sk-...
+The Bible is the highest authority within Proyecto Génesis.
+
+Artificial intelligence exists only to assist the study of Scripture.
+
+---
+
+## Transparency
+
+Every response clearly distinguishes:
+
+- Biblical text
+- Historical context
+- Original-language analysis
+- AI-generated explanation
+
+The user should always know which information comes directly from Scripture and which comes from AI.
+
+---
+
+## Trust
+
+Every answer should be:
+
+- Traceable
+- Explainable
+- Biblically grounded
+- Honest about uncertainty
+
+Proyecto Génesis never fabricates certainty.
+
+---
+
+## Education Before Automation
+
+The objective is to help users become better Bible students—not dependent users.
+
+Whenever possible, Proyecto Génesis encourages users to continue reading the biblical passage for themselves.
+
+---
+
+## Multi-Tradition Framework
+
+When multiple recognized Christian interpretations exist, Proyecto Génesis presents them transparently and respectfully without promoting one tradition as absolute.
+
+---
+
+# Repository Structure
+
 ```
-
-Environment variables are validated at runtime by
-[`src/config/env.ts`](src/config/env.ts). A missing or empty required value
-raises an explicit error rather than failing later at the call site.
-
-## 7. Usage
-
-| Command                | Description                                        |
-| ---------------------- | -------------------------------------------------- |
-| `npm run dev`          | Start the development server on `localhost:3000`.  |
-| `npm run build`        | Produce a production build.                        |
-| `npm run start`        | Serve the production build.                        |
-| `npm run typecheck`    | Type-check with `tsc --noEmit`.                    |
-| `npm run lint`         | Lint with ESLint.                                  |
-| `npm run lint:fix`     | Lint and apply fixes.                              |
-| `npm run format`       | Format with Prettier.                              |
-| `npm run format:check` | Verify formatting without writing.                 |
-| `npm run verify`       | Run typecheck, lint, and format check together.    |
-
-Builds that legitimately run without secrets (container image builds,
-lint-only CI jobs) may set `SKIP_ENV_VALIDATION=1` to bypass validation.
-Never set it in an environment that serves traffic.
-
-## 8. Project Structure
-
-```text
 proyecto-genesis/
-├── docs/                    # Project documentation
-├── scripts/                 # Repository tooling
-├── src/
-│   ├── app/                 # Next.js App Router — routing only
-│   │   ├── (marketing)/     # Public route group (Home)
-│   │   ├── (app)/           # Application route group (Chat)
-│   │   ├── layout.tsx       # Root layout and shared chrome
-│   │   └── globals.css      # Tailwind entry and design tokens
-│   ├── components/
-│   │   ├── ui/              # shadcn/ui primitives, owned in-repo
-│   │   └── layout/          # Header, footer, container, page header
-│   ├── config/              # Environment schema and site metadata
-│   ├── features/            # Feature-scoped modules (none yet)
-│   ├── hooks/               # Shared React hooks (none yet)
-│   ├── lib/                 # Cross-cutting utilities and clients
-│   ├── types/               # Shared types (none yet)
-│   └── README.md
-├── tests/                   # Automated tests (framework not yet chosen)
-├── components.json          # shadcn/ui configuration
-├── eslint.config.mjs        # ESLint flat configuration
-├── next.config.ts           # Next.js configuration
-└── tsconfig.json            # TypeScript configuration and path aliases
+
+00_FOUNDATION/
+Project charter
+Vision
+Governance
+
+01_PRODUCT/
+Product requirements
+Learning framework
+User experience
+Marketing
+
+02_ARCHITECTURE/
+System architecture
+AI architecture
+Security
+Genesis Library
+
+03_AI/
+Conversation Engine
+Knowledge Engine
+Study Workflow
+Voice
+Governance
+Transparency
+
+04_CONTENT/
+Biblical resources
+Historical resources
+Editorial guidelines
+
+05_DESIGN/
+Brand
+UI
+UX
+
+06_ENGINEERING/
+Implementation
+Specifications
+Tasks
+
+07_TESTING/
+QA
+Acceptance tests
+
+08_LEGAL/
+Privacy
+Licensing
+Terms
+
+09_BUSINESS/
+Pricing
+Financial model
+
+10_RELEASES/
+Release management
 ```
-
-Absolute imports are configured as `@/*` → `src/*`.
-
-## 9. Documentation
-
-All project documentation lives in [`docs/`](docs/README.md).
-
-## 10. Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
-
-## 11. Roadmap
-
-See [ROADMAP.md](ROADMAP.md).
-
-## 12. Changelog
-
-See [CHANGELOG.md](CHANGELOG.md).
-
-## 13. License
-
-See [LICENSE.md](LICENSE.md).
-
-## 14. Support
-
-See [SUPPORT.md](SUPPORT.md).
 
 ---
 
-## Revision History
+# Development Philosophy
 
-| Version | Date         | Author       | Description        |
-| ------- | ------------ | ------------ | ------------------ |
-| `0.1.0` | `<YYYY-MM-DD>` | `<Author>` | Initial template.  |
+Proyecto Génesis follows a documentation-first engineering process.
+
+Every feature progresses through the following lifecycle:
+
+```
+Idea
+
+↓
+
+Discussion
+
+↓
+
+Specification
+
+↓
+
+Approval
+
+↓
+
+Implementation
+
+↓
+
+Review
+
+↓
+
+Merge
+```
+
+Code should never become the source of truth.
+
+Documentation is the source of truth.
+
+---
+
+# Engineering Principles
+
+The project follows several engineering principles.
+
+- Build for long-term maintainability.
+- Prefer clarity over cleverness.
+- Separate product decisions from implementation.
+- Keep modules loosely coupled.
+- Design for future AI providers.
+- Minimize technical debt.
+- Preserve backwards compatibility whenever practical.
+
+---
+
+# Technology Stack
+
+Current implementation targets:
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Vercel
+
+Temporary AI provider:
+
+- OpenAI
+
+The AI provider is considered replaceable and will eventually be superseded by the Genesis orchestration engine.
+
+---
+
+# Current Status
+
+Current milestone:
+
+**Milestone 1 — Foundation**
+
+Repository established.
+
+Engineering bootstrap completed.
+
+Core documentation in progress.
+
+---
+
+# Roadmap
+
+Phase 1
+
+- Repository
+- Documentation
+- Architecture
+
+Phase 2
+
+- Study Interface
+- Conversation UI
+
+Phase 3
+
+- Temporary AI Integration
+
+Phase 4
+
+- Genesis Knowledge Engine
+
+Phase 5
+
+- Original Language Engine
+
+Phase 6
+
+- Voice Experience
+
+Phase 7
+
+- Personalized Learning
+
+Phase 8
+
+- Public Beta
+
+---
+
+# Contributing
+
+Proyecto Génesis follows a documentation-first workflow.
+
+Before implementing new functionality:
+
+1. Define the feature.
+2. Write the specification.
+3. Review the specification.
+4. Implement.
+5. Validate.
+6. Merge.
+
+---
+
+# License
+
+License to be determined.
+
+---
+
+*"Technology should illuminate Scripture, never overshadow it."*
